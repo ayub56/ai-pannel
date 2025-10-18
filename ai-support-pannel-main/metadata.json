@@ -1,0 +1,5 @@
+{
+  "name": "AI-Powered Registration & Support Portal",
+  "description": "An intelligent system for user registration, digital ID card generation, and multichannel AI-powered support using Gemini. It features a Saylani-style form, a smart FAQ system, and a chatbot for instant assistance.",
+  "requestFramePermissions": []
+}
